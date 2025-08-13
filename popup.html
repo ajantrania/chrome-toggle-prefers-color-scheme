@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Controller</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Color Scheme Controller</h1>
+            <div class="toggle-section">
+                <label class="toggle-label">
+                    <input type="checkbox" id="enabled" checked>
+                    <span class="toggle-slider"></span>
+                    Extension Enabled
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <div class="domain-section">
+                <label for="current-domain">Current Domain:</label>
+                <div id="current-domain" class="domain-display">Loading...</div>
+            </div>
+
+            <div class="scheme-section">
+                <h3>Color Scheme Preference</h3>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="scheme" value="light">
+                        <span class="radio-text">Light</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="scheme" value="dark">
+                        <span class="radio-text">Dark</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="scheme" value="system" checked>
+                        <span class="radio-text">System</span>
+                    </label>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

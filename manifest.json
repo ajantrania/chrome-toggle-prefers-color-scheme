@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Color Scheme Controller",
+  "version": "1.0.0",
+  "description": "Control prefers-color-scheme per domain",
+  "permissions": [
+    "debugger",
+    "storage",
+    "activeTab",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/system-16.png",
+      "32": "icons/system-32.png",
+      "48": "icons/system-48.png",
+      "128": "icons/system-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
